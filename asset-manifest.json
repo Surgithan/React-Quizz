@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-Quizz/static/css/main.d0832f1c.css",
+    "main.js": "/React-Quizz/static/js/main.75dcc118.js",
+    "index.html": "/React-Quizz/index.html",
+    "main.d0832f1c.css.map": "/React-Quizz/static/css/main.d0832f1c.css.map",
+    "main.75dcc118.js.map": "/React-Quizz/static/js/main.75dcc118.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0832f1c.css",
+    "static/js/main.75dcc118.js"
+  ]
+}
